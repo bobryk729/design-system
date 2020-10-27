@@ -1637,7 +1637,7 @@ eval("\n\nvar Call = __webpack_require__(/*! es-abstract/2019/Call */ \"X0RI\");
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
-eval("\n\nObject.defineProperty(exports, \"__esModule\", {\n  value: true\n});\nexports.version = void 0;\nvar version = '6.0.25';\nexports.version = version;\n\n//# sourceURL=webpack://storybook_ui_dll/../api/dist/version.js?");
+eval("\n\nObject.defineProperty(exports, \"__esModule\", {\n  value: true\n});\nexports.version = void 0;\nvar version = '6.0.26';\nexports.version = version;\n\n//# sourceURL=webpack://storybook_ui_dll/../api/dist/version.js?");
 
 /***/ }),
 

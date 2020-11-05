@@ -6932,7 +6932,7 @@ eval("function _defineProperty(obj, key, value) {\n  if (key in obj) {\n    Obje
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
-eval("\n\nObject.defineProperty(exports, \"__esModule\", {\n  value: true\n});\nexports.version = void 0;\nvar version = '6.0.26';\nexports.version = version;\n\n//# sourceURL=webpack://storybook_docs_dll//Users/shilman/projects/baseline/storybook/lib/api/dist/version.js?");
+eval("\n\nObject.defineProperty(exports, \"__esModule\", {\n  value: true\n});\nexports.version = void 0;\nvar version = '6.0.27';\nexports.version = version;\n\n//# sourceURL=webpack://storybook_docs_dll//Users/shilman/projects/baseline/storybook/lib/api/dist/version.js?");
 
 /***/ }),
 

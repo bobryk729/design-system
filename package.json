@@ -59,7 +59,7 @@
     "cssnano": "^5.0.6",
     "eslint": "^8.3.0",
     "eslint-config-airbnb-base": "^15.0.0",
-    "eslint-config-prettier": "^8.3.0",
+    "eslint-config-prettier": "^10.1.5",
     "eslint-plugin-import": "^2.25.3",
     "git-state": "^4.1.0",
     "glob": "^7.1.7",
